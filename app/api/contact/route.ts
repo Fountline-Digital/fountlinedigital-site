@@ -34,6 +34,12 @@ const allowedPackages = new Set([
   "maintenance-business",
   "maintenance-enterprise",
   "maintenance-custom",
+  "web-template-launch",
+  "bundle-starter-kit",
+  "bundle-launch-kit",
+  "bundle-growth-kit",
+  "bundle-app-launch-kit",
+  "bundle-both-platforms",
 ]);
 
 function cleanText(value: unknown, maxLength: number): string {

@@ -17,6 +17,12 @@ type Package = {
   label: string;
   description: string;
   highlights: string[];
+  /** Shown as "Starting at ..." on the package card. */
+  price?: string;
+  /** Small line under the price, e.g. "Website plan · App plan $99/mo". */
+  priceNote?: string;
+  /** Defaults to "Discuss this package" → #contact. */
+  cta?: { label: string; href: string };
 };
 
 type Service = {
@@ -39,6 +45,7 @@ const services: Service[] = [
     packages: [
       {
         name: "Essentials",
+        price: "$1,500",
         label: "Make a strong first impression.",
         description:
           "Best for: businesses that need a professional online presence without custom development.",
@@ -54,6 +61,8 @@ const services: Service[] = [
       },
       {
         name: "Business",
+        price: "$5,000",
+        priceNote: "Online store add-on from $2,000",
         label: "Build for momentum.",
         description:
           "Best for: established small businesses, growing service providers, professional firms, local companies with multiple services or locations, and organizations that need a stronger website to generate and manage leads.",
@@ -71,6 +80,8 @@ const services: Service[] = [
       },
       {
         name: "Enterprise",
+        price: "$7,500",
+        priceNote: "Quoted after a discovery call",
         label: "Create a better digital workflow.",
         description:
           "Best for: organizations that need a custom portal, internal system, advanced ecommerce experience, connected workflows, or scalable web application.",
@@ -85,6 +96,8 @@ const services: Service[] = [
       },
       {
         name: "Custom",
+        price: "$7,500",
+        priceNote: "Quoted after a discovery call",
         label: "Solve the complex version.",
         description:
           "Best for: organizations with specialized requirements, evolving product ideas, or a need for an ongoing technical partner.",
@@ -108,6 +121,8 @@ const services: Service[] = [
     packages: [
       {
         name: "Essentials",
+        price: "$3,000",
+        priceNote: "Per platform (iOS or Android)",
         label: "Turn the idea into a direction.",
         description:
           "Best for: businesses, organizations, and events that want a straightforward branded app without accounts, backend systems, or custom functionality.",
@@ -124,6 +139,8 @@ const services: Service[] = [
       },
       {
         name: "Business",
+        price: "$12,000",
+        priceNote: "Per platform (iOS or Android)",
         label: "Bring the first version to life.",
         description:
           "Best for: businesses, organizations, and events that need a branded native app with customer accounts, live content, scheduling, service requests, event features, member resources, or a focused connection to an existing business system.",
@@ -138,6 +155,8 @@ const services: Service[] = [
       },
       {
         name: "Enterprise",
+        price: "$18,000",
+        priceNote: "Quoted after a discovery call",
         label: "Make the experience more capable.",
         description:
           "Best for: organizations that need a connected, high-capability native mobile app built around their operations or customer experience.",
@@ -152,6 +171,8 @@ const services: Service[] = [
       },
       {
         name: "Custom",
+        price: "$18,000",
+        priceNote: "Quoted after a discovery call",
         label: "Build around the whole vision.",
         description:
           "Best for: teams with a unique product vision, advanced technical needs, or an evolving mobile roadmap.",
@@ -175,6 +196,7 @@ const services: Service[] = [
     packages: [
       {
         name: "Essentials",
+        price: "$500",
         label: "Start with a confident visual base.",
         description:
           "Best for: businesses that need a clean, professional visual starting point.",
@@ -189,6 +211,7 @@ const services: Service[] = [
       },
       {
         name: "Campaign",
+        price: "$1,000",
         label: "Create a brand people recognize.",
         description:
           "Best for: businesses promoting a specific offer, event, launch, or campaign.",
@@ -204,6 +227,7 @@ const services: Service[] = [
       },
       {
         name: "Brand",
+        price: "$2,500",
         label: "Bring the brand into motion.",
         description:
           "Best for: businesses that need a polished, scalable identity across every customer touchpoint.",
@@ -219,6 +243,8 @@ const services: Service[] = [
       },
       {
         name: "Custom",
+        price: "$4,000",
+        priceNote: "Quoted from a creative brief",
         label: "Design for the bigger picture.",
         description:
           "Best for: businesses with specialized design needs, major creative initiatives, or ongoing marketing demands.",
@@ -238,10 +264,12 @@ const services: Service[] = [
     eyebrow: "Support after launch",
     title: "Keep your digital presence working after launch.",
     description:
-      "Stay current, supported, and ready to adapt without treating every update like a brand-new project.",
+      "Stay current, supported, and ready to adapt without treating every update like a brand-new project. Every plan comes in a website version and an app version; app plans add SDK updates, app-store compliance checks, and store releases.",
     packages: [
       {
         name: "Essentials",
+        price: "$75/mo",
+        priceNote: "Website plan · App plan $99/mo",
         label: "Keep the basics handled.",
         description:
           "Best for: businesses that need baseline technical upkeep without ongoing content or feature work.",
@@ -256,6 +284,8 @@ const services: Service[] = [
       },
       {
         name: "Business",
+        price: "$149/mo",
+        priceNote: "Website plan · App plan $199/mo",
         label: "Keep improving as you grow.",
         description:
           "Best for: businesses with an active website or app that needs regular attention beyond baseline upkeep.",
@@ -269,6 +299,8 @@ const services: Service[] = [
       },
       {
         name: "Enterprise",
+        price: "$275/mo",
+        priceNote: "Website plan · App plan $400/mo",
         label: "Stay responsive and proactive.",
         description:
           "Best for: organizations that rely on their website or app for sales, customer service, or daily operations.",
@@ -282,6 +314,8 @@ const services: Service[] = [
       },
       {
         name: "Custom",
+        price: "$400/mo",
+        priceNote: "Quoted for your systems",
         label: "Support that fits the operation.",
         description:
           "Best for: organizations with complex technology, multiple systems, or specialized ongoing support requirements.",
@@ -291,6 +325,128 @@ const services: Service[] = [
           "Hosting, deployments, security, backups, integrations, and store-release management",
           "Optional reserved development capacity and on-call coverage",
           "Strategic technical planning and long-term support",
+        ],
+      },
+    ],
+  },
+  {
+    value: "templates",
+    label: "Templates",
+    eyebrow: "Launch faster",
+    title: "Ten ready-made websites built for local businesses.",
+    description:
+      "Restaurants, salons, contractors, churches, gyms, shops, and more. Download one and launch it yourself, or have us load your content and launch it for you.",
+    packages: [
+      {
+        name: "Download",
+        price: "$39",
+        priceNote: "Single-page · Multi-page $69 · All 10 for $149",
+        label: "Launch it yourself.",
+        description:
+          "Best for: do-it-yourselfers who are comfortable editing one settings file and publishing to Netlify.",
+        highlights: [
+          "Mobile-ready, fast, no monthly builder fees",
+          "Edit one file to change all your content",
+          "Working contact form on Netlify",
+          "Step-by-step setup guide and launch checklist",
+          "License for one website",
+          "Instant download after checkout",
+        ],
+        cta: { label: "Browse the templates", href: "/templates" },
+      },
+      {
+        name: "Template Launch",
+        price: "$600",
+        priceNote: "Single-page · Multi-page $950",
+        label: "We launch it for you.",
+        description:
+          "Best for: businesses that want a professional site live quickly without a custom design.",
+        highlights: [
+          "Pick any of the 10 templates",
+          "We add your content, photos, and colors",
+          "One contact form, mobile-ready",
+          "Domain connection and launch",
+          "1 revision round",
+          "Upgrade to Web Essentials any time",
+        ],
+        cta: { label: "See the templates", href: "/templates" },
+      },
+    ],
+  },
+  {
+    value: "bundles",
+    label: "Bundles",
+    eyebrow: "Better together",
+    title: "Brand, build, and support in one package.",
+    description:
+      "Bundles combine the services new businesses usually need together, for less than buying each one separately. Maintenance included in a bundle continues at the regular monthly price after the included months.",
+    packages: [
+      {
+        name: "Starter Kit",
+        price: "$995",
+        priceNote: "Save $105",
+        label: "Look established on day one.",
+        description: "Template Launch (single-page) plus Design Essentials.",
+        highlights: [
+          "New logo or logo refresh",
+          "Color palette and typography",
+          "One template website, launched",
+          "Your new brand applied to the site",
+        ],
+      },
+      {
+        name: "Launch Kit",
+        price: "$1,995",
+        priceNote: "Save $230",
+        label: "Everything to open your doors online.",
+        description:
+          "Design Essentials, Web Essentials, and 3 months of Maintenance Essentials (website).",
+        highlights: [
+          "New logo and visual foundation",
+          "Up to 5-page professional website",
+          "Basic SEO and analytics",
+          "3 months of updates, backups, and monitoring",
+        ],
+      },
+      {
+        name: "Growth Kit",
+        price: "$6,995",
+        priceNote: "Save $952",
+        label: "A brand and website built to generate leads.",
+        description:
+          "Design Brand, Web Business, and 3 months of Maintenance Business (website).",
+        highlights: [
+          "Full logo suite and brand guidelines",
+          "Up to 15-page tailored website",
+          "Booking, CRM, and lead routing",
+          "3 months of care with monthly update time",
+        ],
+      },
+      {
+        name: "App Launch Kit",
+        price: "$3,395",
+        priceNote: "Save $402",
+        label: "Your brand in the app store.",
+        description:
+          "Design Essentials, App Essentials, and 3 months of Maintenance Essentials (app).",
+        highlights: [
+          "New logo and visual foundation",
+          "Native iOS or Android app",
+          "App-store submission support",
+          "3 months of app updates and store checks",
+        ],
+      },
+      {
+        name: "Both Platforms",
+        price: "$5,400",
+        priceNote: "Save $600",
+        label: "iPhone and Android, together.",
+        description: "App Essentials built for both the App Store and Google Play.",
+        highlights: [
+          "The same branded app on iOS and Android",
+          "Up to 5 screens each",
+          "Both store submissions",
+          "1 revision round per platform",
         ],
       },
     ],
@@ -335,6 +491,24 @@ function PackagePanel({ service }: { service: Service }) {
           <span className="h-px w-10 bg-white/70" aria-hidden="true" />
         </div>
 
+        {activePackage.price ? (
+          <div className="mt-5">
+            <p className="text-sm text-white">
+              <span className="text-[0.65rem] font-medium uppercase tracking-[0.2em] text-white/70">
+                Starting at
+              </span>{" "}
+              <span className="text-2xl font-semibold tracking-[-0.04em] text-white sm:text-3xl">
+                {activePackage.price}
+              </span>
+            </p>
+            {activePackage.priceNote ? (
+              <p className="mt-1 text-xs text-white/70">
+                {activePackage.priceNote}
+              </p>
+            ) : null}
+          </div>
+        ) : null}
+
         <h3 className="mt-5 text-xl font-semibold tracking-[-0.035em] text-white sm:text-2xl">
           {activePackage.label}
         </h3>
@@ -359,13 +533,13 @@ function PackagePanel({ service }: { service: Service }) {
         </ul>
 
         <a
-          href="#contact"
+          href={activePackage.cta?.href ?? "#contact"}
           className={cn(
             buttonVariants({ size: "default" }),
             "mt-6 w-full cursor-pointer border border-white bg-white text-black hover:border-zinc-200 hover:bg-zinc-200 hover:text-black active:border-zinc-300 active:bg-zinc-300 sm:w-auto"
           )}
         >
-          Discuss this package
+          {activePackage.cta?.label ?? "Discuss this package"}
           <ArrowUpRight
             data-icon="inline-end"
             className="size-4"

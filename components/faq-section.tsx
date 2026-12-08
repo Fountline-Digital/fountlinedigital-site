@@ -16,7 +16,19 @@ const faqs = [
     value: "cost",
     question: "How much does a project cost?",
     answer:
-      "Project cost depends on the scope, complexity, timeline, and goals involved. After an initial conversation, you will receive a clear direction on what makes sense before work begins.",
+      "Websites start at $1,500, mobile apps at $3,000 per platform, branding at $500, and maintenance plans at $75 a month. Template websites start at $39 to download or $600 for us to launch. Your final price depends on scope, and you get a written quote before any work begins. Projects start with a 50% deposit, with the balance due on delivery.",
+  },
+  {
+    value: "templates",
+    question: "How do the website templates work?",
+    answer:
+      "Pick one of ten templates built for local businesses. Download it and launch it yourself (from $39), or have us add your content and launch it for you (from $600). Downloads are instant after checkout, licensed for one website, and non-refundable, so try the live demos first.",
+  },
+  {
+    value: "bundles",
+    question: "Do you offer bundles or discounts?",
+    answer:
+      "Yes. Bundles combine branding, a website or app, and maintenance for less than buying them separately, starting with the $995 Starter Kit. Veterans, first responders, nonprofits, and churches save 10%, paying a project in full up front saves 5%, and prepaying maintenance saves up to two months.",
   },
   {
     value: "timeline",

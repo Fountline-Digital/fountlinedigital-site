@@ -5,15 +5,16 @@ import { useState } from "react";
 import Image from "next/image";
 
 const leftLinks = [
-  { label: "Home", href: "#hero" },
-  { label: "Services", href: "#services" },
-  { label: "Process", href: "#process" },
+  { label: "Home", href: "/#hero" },
+  { label: "Services", href: "/#services" },
+  { label: "Process", href: "/#process" },
 ];
 
 const rightLinks = [
   /*{ label: "Work", href: "#work" },*/
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "Templates", href: "/templates" },
+  { label: "FAQ", href: "/#faq" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 const desktopLinkClass =
@@ -42,7 +43,7 @@ export function NavBar() {
         </div>
 
         <a
-  href="#hero"
+  href="/#hero"
   aria-label="Fountline Digital home"
   className="relative z-10 inline-flex items-center justify-center"
 >
