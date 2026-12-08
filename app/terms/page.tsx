@@ -6,7 +6,7 @@ export default function TermsPage() {
     <LegalPage
       eyebrow="Fountline Digital"
       title="Terms of Use"
-      updatedAt="August 16, 2026"
+      updatedAt="December 8, 2026"
     >
       <LegalSection title="Acceptance of these terms">
         <p>
@@ -29,6 +29,27 @@ export default function TermsPage() {
           Any project work, pricing, timelines, deliverables, and payment terms
           will be governed by a separate written proposal, statement of work, or
           service agreement agreed upon by both parties.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Website template purchases">
+        <p>
+          Website templates sold on this site are digital downloads delivered
+          immediately after payment. Each purchase grants a non-exclusive,
+          non-transferable license to use the template for one website, for
+          yourself or for one client. Buying all ten templates grants one
+          website per template.
+        </p>
+        <p>
+          You may edit the template however you like for that website. You
+          may not resell, redistribute, share, or offer the template files, in
+          original or modified form, as a template, theme, or download.
+        </p>
+        <p>
+          Because downloads are delivered instantly, all template sales are
+          final and non-refundable. Please review the live demos before
+          purchasing. Templates are provided as-is; setup help is available
+          through a paid Template Launch or other service.
         </p>
       </LegalSection>
 

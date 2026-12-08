@@ -57,6 +57,26 @@ const packagesByService: Record<
       label: "Web Custom",
       description: "A tailored scope for a unique web need.",
     },
+    {
+      id: "web-template-launch",
+      label: "Template Launch",
+      description: "We launch one of our website templates with your content.",
+    },
+    {
+      id: "bundle-starter-kit",
+      label: "Starter Kit (bundle)",
+      description: "Template Launch plus a new logo and colors.",
+    },
+    {
+      id: "bundle-launch-kit",
+      label: "Launch Kit (bundle)",
+      description: "Logo, Web Essentials site, and 3 months of maintenance.",
+    },
+    {
+      id: "bundle-growth-kit",
+      label: "Growth Kit (bundle)",
+      description: "Full brand, Web Business site, and 3 months of maintenance.",
+    },
   ],
   app: [
     {
@@ -78,6 +98,16 @@ const packagesByService: Record<
       id: "app-custom",
       label: "App Custom",
       description: "A tailored mobile engagement.",
+    },
+    {
+      id: "bundle-app-launch-kit",
+      label: "App Launch Kit (bundle)",
+      description: "Logo, App Essentials, and 3 months of app maintenance.",
+    },
+    {
+      id: "bundle-both-platforms",
+      label: "Both Platforms (bundle)",
+      description: "App Essentials for both iOS and Android.",
     },
   ],
   design: [
